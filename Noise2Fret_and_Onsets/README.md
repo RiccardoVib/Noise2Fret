@@ -30,8 +30,8 @@ Their outputs n and p(j) are combined into an additive bias on the cross-attenti
 | TC | 0.80 | 0.68 | 0.74 | 0.77 | 0.66 | 0.71 | 0.96 | **0.81** | 0.66 | 0.73 | 0.78 | 0.63 | 0.70 | 0.95 |
 | N2F | **0.87** | **0.79** | **0.82** | **0.87** | **0.79** | **0.82** | **0.99** | 0.79 | 0.72 | **0.76** | **0.79** | **0.72** | **0.76** | **0.99** |
 | N2F† | 0.85 | 0.78 | 0.81 | 0.85 | 0.78 | 0.81 | 0.99 | 0.78 | 0.71 | 0.75 | 0.78 | 0.71 | 0.75 | 0.99 |
-| N2F (Oracle-count) | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. |
-| N2F (Oracle-onsets) | 0.92 | 0.91 | 0.91 | 0.89 | 0.88 | 0.89 | 0.97 | 0. | 0. | 0. | 0. | 0. | 0. | 0. |
+| N2F (Oracle-count) | 0.92 | 0.91 | 0.91 | 0.89 | 0.88 | 0.89 | 0.97 | 0.81 | 0.80 | 0.80 | 0.74 | 0.74 | 0.74 | 0.92 |
+| N2F (Oracle-onsets) | 0.92 | 0.91 | 0.91 | 0.89 | 0.88 | 0.89 | 0.97 | 0.82 | 0.80 | 0.81 | 0.76 | 0.75 | 0.75 | 0.92 |
 | N2F (100ms) | 0.76 | 0.72 | 0.74 | 0.75 | 0.72 | 0.74 | 0.99 | 0.85 | 0.85 | 0.85 | 0.84 | 0.84 | 0.84 | 0.98 |
 
 **Table 1.** Note-level tablature metrics on GOAT and GuitarSet for FretNet (FN), TabCNN-Conformer (TC), Noise2Fret (N2F), and Noise2Fret without onset-conditioned cross-attention (N2F†). Best performances are highlighted in bold.
