@@ -20,7 +20,21 @@ Their outputs n and p(j) are combined into an additive bias on the cross-attenti
 **Table:** Computational complexity of the models considered in this study, reported as number of trainable parameters and floating-point operations per second (FLOPs).
 
 [1] K. Sehun, H. Tomoki, and T. Tomoki, “Note-level automatic guitar transcription using attention mechanism,” in EUSIPCO, 2022, pp. 229–233.
+
 [2] F. Cwitkowitz, T. Hirvonen, and A. Klapuri, “Fret-net: Continuous-valued pitch contour streaming for polyphonic guitar tablature transcription,” in Proceedings of IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2023.
+
+
+| Model | GOAT PP | GOAT PR | GOAT PF | GOAT TP | GOAT TR | GOAT TF | GOAT TDR | GuitarSet PP | GuitarSet PR | GuitarSet PF | GuitarSet TP | GuitarSet TR | GuitarSet TF | GuitarSet TDR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FN | 0.54 | 0.65 | 0.59 | 0.50 | 0.61 | 0.55 | 0.93 | 0.54 | **0.74** | 0.63 | 0.77* | 0.66 | 0.56 | 0.89 |
+| TC | 0.80 | 0.68 | 0.74 | 0.77 | 0.66 | 0.71 | 0.96 | **0.81** | 0.66 | 0.73 | 0.78 | 0.63 | 0.70 | 0.95 |
+| N2F | **0.87** | **0.79** | **0.82** | **0.87** | **0.79** | **0.82** | **0.99** | 0.79 | 0.72 | **0.76** | **0.79** | **0.72** | **0.76** | **0.99** |
+| N2F† | 0.85 | 0.78 | 0.81 | 0.85 | 0.78 | 0.81 | 0.99 | 0.78 | 0.71 | 0.75 | 0.78 | 0.71 | 0.75 | 0.99 |
+| N2F (Oracle-count) | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. |
+| N2F (Oracle-onsets) | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. | 0. |
+| N2F (100ms) | 0.76 | 0.72 | 0.74 | 0.75 | 0.72 | 0.74 | 0.99 | 0.85 | 0.85 | 0.85 | 0.84 | 0.84 | 0.84 | 0.98 |
+
+**Table 1.** Note-level tablature metrics on GOAT and GuitarSet for FretNet (FN), TabCNN-Conformer (TC), Noise2Fret (N2F), and Noise2Fret without onset-conditioned cross-attention (N2F†). Best performances are highlighted in bold.
  
  ### Folder Structure
 
